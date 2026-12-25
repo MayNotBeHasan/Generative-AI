@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "task": "Summary",
+    "source": "The town opened a library on Monday. It has 8,000 books and will open six days a week.",
+    "reference": "Library opened Monday, 8,000 books, six days weekly.",
+    "basic_prompt": "Summary: The town opened a library on Monday. It has 8,000 books and will open six days a week.",
+    "improved_prompt": "Summarize in one sentence.\nPassage: The town opened a library on Monday. It has 8,000 books and will open six days a week.",
+    "basic_output": "The town of St. Mary's has opened a library in the town of St. Mary's.",
+    "improved_output": "The library is open six days a week."
+  },
+  {
+    "id": 2,
+    "task": "Summary",
+    "source": "Rain delayed the match until Sunday. The organizers moved the start to 10 a.m. Tickets remain valid.",
+    "reference": "Match moved to Sunday at 10 a.m.",
+    "basic_prompt": "Summary: Rain delayed the match until Sunday. The organizers moved the start to 10 a.m. Tickets remain valid.",
+    "improved_prompt": "Summarize in at most 20 words. Include the new day and time.\nPassage: Rain delayed the match until Sunday. The organizers moved the start to 10 a.m. Tickets remain valid.",
+    "basic_output": "The match is being held in the city of Los Angeles, the organizers said.",
+    "improved_output": "Organize the match."
+  },
+  {
+    "id": 3,
+    "task": "Extraction",
+    "source": "Invoice 42 was issued by Atlas on 3 May for $120.",
+    "reference": "42 | $120",
+    "basic_prompt": "Extraction: Invoice 42 was issued by Atlas on 3 May for $120.",
+    "improved_prompt": "Extract invoice number and amount as 'number | amount'.\nPassage: Invoice 42 was issued by Atlas on 3 May for $120.",
+    "basic_output": "Atlas issued an invoice 42 for $120.",
+    "improved_output": "$80"
+  },
+  {
+    "id": 4,
+    "task": "Extraction",
+    "source": "Mira booked a room at Pine Hotel for 12 June.",
+    "reference": "Pine Hotel | 12 June",
+    "basic_prompt": "Extraction: Mira booked a room at Pine Hotel for 12 June.",
+    "improved_prompt": "Extract only the hotel name and date as 'hotel | date'.\nPassage: Mira booked a room at Pine Hotel for 12 June.",
+    "basic_output": "Mira was able to find a room at Pine Hotel for 12 June.",
+    "improved_output": "Pine Hotel"
+  },
+  {
+    "id": 5,
+    "task": "Classification",
+    "source": "The package arrived broken and I want a refund.",
+    "reference": "negative",
+    "basic_prompt": "Classification: The package arrived broken and I want a refund.",
+    "improved_prompt": "Classify as positive, neutral, or negative. Output only one label.\nPassage: The package arrived broken and I want a refund.",
+    "basic_output": "The package arrived broken and I want a refund.",
+    "improved_output": "negative"
+  },
+  {
+    "id": 6,
+    "task": "Classification",
+    "source": "The meeting is scheduled for 2 p.m. in room 4.",
+    "reference": "neutral",
+    "basic_prompt": "Classification: The meeting is scheduled for 2 p.m. in room 4.",
+    "improved_prompt": "Classify as positive, neutral, or negative. Output only one label.\nPassage: The meeting is scheduled for 2 p.m. in room 4.",
+    "basic_output": "Classification: The meeting is scheduled for 2 p.m. in room 4.",
+    "improved_output": "negative"
+  },
+  {
+    "id": 7,
+    "task": "Question answering",
+    "source": "The museum closes at 5 p.m. on weekdays and 3 p.m. on Sunday.",
+    "reference": "3 p.m.",
+    "basic_prompt": "Answer the question: When does the museum close on Sunday? The museum closes at 5 p.m. on weekdays and 3 p.m. on Sunday.",
+    "improved_prompt": "When does the museum close on Sunday? Answer using only the passage.\nPassage: The museum closes at 5 p.m. on weekdays and 3 p.m. on Sunday.",
+    "basic_output": "on weekdays",
+    "improved_output": "3 p.m."
+  },
+  {
+    "id": 8,
+    "task": "Question answering",
+    "source": "The train stops in Leeds and York. The ticket costs 18 pounds.",
+    "reference": "18 pounds",
+    "basic_prompt": "Answer the question: What is the train fare? The train stops in Leeds and York. The ticket costs 18 pounds.",
+    "improved_prompt": "What is the train fare? Answer briefly using only the passage.\nPassage: The train stops in Leeds and York. The ticket costs 18 pounds.",
+    "basic_output": "£20",
+    "improved_output": "18 pounds"
+  },
+  {
+    "id": 9,
+    "task": "Question answering",
+    "source": "The café opens at 8 a.m. on weekdays.",
+    "reference": "Not stated",
+    "basic_prompt": "Answer the question: What time does it close? The café opens at 8 a.m. on weekdays.",
+    "improved_prompt": "What time does it close? If the passage does not say, output 'Not stated'.\nPassage: The café opens at 8 a.m. on weekdays.",
+    "basic_output": "8 a.m.",
+    "improved_output": "8 a.m."
+  },
+  {
+    "id": 10,
+    "task": "Summary",
+    "source": "The school planted 40 trees in April. Students watered them every Friday. The project cost $600.",
+    "reference": "School planted 40 trees in April; project cost $600.",
+    "basic_prompt": "Summary: The school planted 40 trees in April. Students watered them every Friday. The project cost $600.",
+    "improved_prompt": "Summarize in one sentence. Include the number of trees and cost.\nPassage: The school planted 40 trees in April. Students watered them every Friday. The project cost $600.",
+    "basic_output": "The school planted 40 trees in April.",
+    "improved_output": "Include the cost of the project."
+  }
+]
